@@ -19,7 +19,7 @@ O sistema foi projetado para ser:
 
 Pode ser utilizado como **alarme básico para portas, janelas ou objetos**, além de servir como **demonstração didática** de conceitos de IoT e automação.
 
-## 🛠️ Tecnologias e Componentes
+## Tecnologias e Componentes
 - Arduino UNO SMD (ATmega328P)
 - Módulo Laser KY-008
 - LDR (fotorresistor)
